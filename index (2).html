@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Minha Lista de Tarefas</h1>
+
+    <div class="add-area">
+        <input id="task-input" type="text" placeholder="Digite uma tarefa...">
+        <button id="add-btn">Adicionar</button>
+    </div>
+
+    <div class="filters">
+        <button data-filter="all" class="active">Todas</button>
+        <button data-filter="pending">Pendentes</button>
+        <button data-filter="done">Concluídas</button>
+        <button class="editar-button">Editar</button>
+    <button class="excluir-button">Excluir</button>
+    </div>
+</header>
+
+<main>
+    <ul id="task-list"></ul>
+</main>
+
+<footer>
+    <p id="pending-count">0 pendentes</p>
+    <button id="clear-done">Limpar concluídas</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
